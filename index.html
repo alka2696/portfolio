@@ -1,127 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Your Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-  </head>
-    
-  <body class="bg-gray-100 font-sans">
-    <!-- Navbar -->
-    <nav
-      class="bg-white shadow-md p-4 flex justify-between items-center fixed top-0 w-full z-10"
-    >
-      <h1 class="text-xl font-bold text-blue-600">Alka Rana</h1>
-      <ul class="flex space-x-6">
-        <li>
-          <a href="#about" class="hover:text-blue-500 font-medium">About</a>
-        </li>
-        <li>
-          <a href="#portfolio" class="hover:text-blue-500 font-medium"
-            >Portfolio</a
-          >
-        </li>
-        <li>
-          <a href="#contact" class="hover:text-blue-500 font-medium">Contact</a>
-        </li>
-      </ul>
-    </nav>
-
-    <!-- Hero Section -->
-    <section
-      class="h-screen flex flex-col items-center justify-center text-center bg-cover bg-center"
-      style="background-image: url(./images/homepagebackground.jpg)"
-    >
-      <div class="bg-black bg-opacity-60 p-10 rounded-xl text-white">
-        <h2 class="text-5xl font-extrabold">
-          Hi, I'm <span class="typed text-blue-400"></span
-          ><span class="typed-cursor"></span>
-        </h2>
-        <p class="text-lg mt-3 font-light">UX/UI Designer & Developer</p>
-        <a
-          href="#portfolio"
-          class="mt-6 inline-block bg-blue-500 text-white px-6 py-3 rounded-full shadow-md hover:bg-blue-600 transition"
-          >View My Work</a
-        >
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="p-10 text-center bg-white">
-      <h2 class="text-3xl font-bold text-gray-800">About Me</h2>
-      <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
-        I'm a multidisciplinary designer passionate about UX/UI, interaction
-        design, and graphic design. I love creating user-friendly experiences
-        with modern and clean aesthetics.
-      </p>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="p-10 bg-gray-200 text-center">
-      <h2 class="text-3xl font-bold text-gray-800">Portfolio</h2>
-      <p class="text-gray-600 mt-2 max-w-3xl mx-auto">
-        Welcome to my portfolio! Explore my expertise in website development and
-        interface design, where every project reflects a fusion of creativity
-        and functionality. Dive into a visual journey showcasing my passion for
-        crafting seamless user experiences and innovative digital solutions.
-      </p>
-      <div class="grid">
-        
-            <a href="https://ericaandreose.github.io/ACD-Letters-from-the-war/" target="_blank">
-                <img src="./images/project1.png" alt="Project 1" />
-            </a>
-        
-    </div>
-    <div class="grid">
-  
-        
-      <a href="https://ericaandreose.github.io/CieLODrive/" target="_blank">
-          <img src="./images/project2.png" alt="Project 2" />
-      </a>
-  
-</div>
-    
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="p-10 text-center bg-white">
-      <h2 class="text-3xl font-bold text-gray-800">Contact</h2>
-      <p class="text-gray-600 mt-2">
-        Let's connect and create something amazing!
-      </p>
-      <div class="mt-6 space-x-6">
-        <a
-          href="http://www.linkedin.com/in/alka-rana-939193160"
-          class="text-blue-600 text-lg font-medium hover:underline"
-          >LinkedIn</a
-        >
-        <a
-          href="https://www.behance.net/alkarana2"
-          class="text-blue-600 text-lg font-medium hover:underline"
-          >Behance</a
-        >
-        <a
-          href="mailto:alkarana2696@gmail.com"
-          class="text-blue-600 text-lg font-medium hover:underline"
-          >Email</a
-        >
-      </div>
-    </section>
-
-    <!-- Typed.js Script -->
-    <script>
-      var typed = new Typed(".typed", {
-        strings: ["UI/UX Designer", "Web Developer", "Graphic Designer"],
-        typeSpeed: 100,
-        backSpeed: 50,
-        backDelay: 2000,
-        loop: true,
-      });
-    </script>
-  
-   
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alka Rana, UX/UI designer in Rome</title>
+<meta name="description" content="Portfolio of Alka Rana, a UX/UI designer in Rome with a background in history and digital humanities.">
+<meta property="og:title" content="Alka Rana, UX/UI designer in Rome">
+<meta property="og:image" content="https://alka2696.github.io/portfolio/images/bologna.webp">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><a class="name" href="#top">Alka Rana</a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#work">Portfolio</a><a href="#experience">Journey</a><a href="#contact">Contact</a></nav></header>
+<main id="top">
+<section class="hero"><div class="box"><h1 aria-label="Hi, I'm Alka, a UI/UX designer">Hi, I'm <span aria-hidden="true"><span class="typed">UI/UX Designer</span></span></h1>
+<p>Alka Rana, UX/UI designer at HCLTech in Rome</p>
+<a class="button" href="#work">View My Work</a></div></section>
+<section id="work" class="wrap block"><h2>Projects</h2>
+<div class="grid"><article class="project ">
+  <a class="shot" href="https://mary-lev.github.io/bologna/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/bologna.webp" alt="Discovering Bologna home page with a view over the city rooftops" loading="lazy"></a>
+  <div class="info"><h3>Discovering Bologna</h3><p>An interactive guide to the history and culture of Bologna and its university, with selectable period themes. I designed the Art Deco and Retro styles.</p><p class="role">Theme design, team project at the University of Bologna</p>
+  <details><summary>View details</summary><dl><dt>Context</dt><dd>Team project by the DHDK group at the University of Bologna.</dd><dt>Content</dt><dd>Articles on sights, Ulisse Aldrovandi and notable women, with an interactive map.</dd><dt>My part</dt><dd>The Art Deco and Retro themes.</dd></dl></details>
+  <a class="visit" href="https://mary-lev.github.io/bologna/" target="_blank" rel="noopener">Visit Discovering Bologna</a></div>
+</article><article class="project ">
+  <a class="shot" href="https://mary-lev.github.io/cognitive_bias/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/biases.webp" alt="IKEA effect page with a description and a diagram of related concepts" loading="lazy"></a>
+  <div class="info"><h3>Cognitive Biases</h3><p>A website that explains human cognitive biases and models them as linked open data. I designed pages for some of the biases.</p><p class="role">Page design, team project at the University of Bologna</p>
+  <details><summary>View details</summary><dl><dt>Course</dt><dd>Knowledge Representation and Knowledge Extraction.</dd><dt>Approach</dt><dd>Human cognitive biases modelled as linked open data.</dd><dt>My part</dt><dd>Page design for some of the biases.</dd></dl></details>
+  <a class="visit" href="https://mary-lev.github.io/cognitive_bias/" target="_blank" rel="noopener">Visit Cognitive Biases</a></div>
+</article><article class="project ">
+  <a class="shot" href="https://ericaandreose.github.io/ACD-Letters-from-the-war/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/letters.webp" alt="Home page of the Arthur Conan Doyle letters edition with a wartime photograph" loading="lazy"></a>
+  <div class="info"><h3>Letters from the War</h3><p>A digital edition of Arthur Conan Doyle’s handwritten letters from the Boer War, with images and transcriptions.</p><p class="role">Team project with Erica Andreose, Karolina Bergamo and Maria Levchenko</p>
+  <details><summary>View details</summary><dl><dt>Course</dt><dd>Scholarly Editing and Digital Textuality.</dd><dt>Plan</dt><dd>Document images, diplomatic transcriptions, TEI XML for some letters and a map of where they were sent from.</dd></dl></details>
+  <a class="visit" href="https://ericaandreose.github.io/ACD-Letters-from-the-war/" target="_blank" rel="noopener">Visit Letters from the War</a></div>
+</article><article class="project ">
+  <a class="shot" href="https://ericaandreose.github.io/CieLODrive/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="images/cielodrive.webp" alt="CieLODrive title over a night view of Los Angeles" loading="lazy"></a>
+  <div class="info"><h3>CieLODrive</h3><p>A linked open data study of how the 1969 Cielo Drive murders were represented across books, film, television, music and the press.</p><p class="role">Team project with Erica Andreose, Gaia Ortona and Francesco Alaimo</p>
+  <details><summary>View details</summary><dl><dt>Course</dt><dd>Knowledge Organization and Cultural Heritage.</dd><dt>Scope</dt><dd>Eleven items, including books, a television episode, trial transcripts, a song and a film.</dd></dl></details>
+  <a class="visit" href="https://ericaandreose.github.io/CieLODrive/" target="_blank" rel="noopener">Visit CieLODrive</a></div>
+</article></div></section>
+<section id="about" class="wrap block about"><h2>About</h2><div>
+<p>I studied history before moving into digital humanities and UX design. Today I work on HCL Workload Automation, where dense technical workflows need to be clear and usable.</p>
+<p>I care about structure, typography and helping people find their way through a lot of information.</p></div></section>
+<section id="experience" class="wrap block"><h2>My journey</h2><h3 class="sub">Work</h3><ol class="timeline">
+<li><p class="when">Sep 2025 to present</p><div><h3>UX/UI Designer</h3><p class="org">HCLTech, Rome</p></div></li>
+<li><p class="when">Oct 2024 to Jan 2025</p><div><h3>Laboratory Intern</h3><p class="org">University of Bologna</p><p>Helped digitise books, manuscripts and other academic materials for the university digital library.</p></div></li>
+<li><p class="when">May to Jul 2024</p><div><h3>UX/UI Intern</h3><p class="org">Studio Verdi22, Imola</p></div></li>
+<li><p class="when">Dec 2023 to May 2024</p><div><h3>Video Graphic Designer Intern</h3><p class="org">PanORama Michigan, Bahrain</p><p>Created videos, animations and augmented reality experiences with Adobe Creative Cloud.</p></div></li>
+<li><p class="when">Oct 2023 to Feb 2024</p><div><h3>Graphic Design Intern</h3><p class="org">SalesEra, Rewa</p><p>Designed print, web, email and social media materials.</p></div></li>
+</ol>
+<h3 class="sub">Education</h3><ol class="timeline">
+<li><p class="when">2022 to 2025</p><div><h3>Master’s degree, Digital Humanities and Digital Knowledge</h3><p class="org">University of Bologna</p></div></li>
+<li><p class="when">2016 to 2018</p><div><h3>Master of Arts, History</h3><p class="org">Jawaharlal Nehru University</p></div></li>
+<li><p class="when">2013 to 2016</p><div><h3>Bachelor of Arts, History</h3><p class="org">Carleton University</p></div></li>
+</ol></section>
+<section id="skills" class="wrap block skills"><h2>Skills</h2><dl>
+<div><dt>Design</dt><dd>UX/UI design, wireframing, prototyping, graphic and video design</dd></div>
+<div><dt>Tools</dt><dd>Adobe XD, Photoshop, Illustrator, Premiere Pro, After Effects, Lightroom</dd></div>
+<div><dt>Web</dt><dd>HTML and CSS</dd></div>
+<div><dt>Certificate</dt><dd>Google UX Design Professional Certificate</dd></div>
+<div><dt>Languages</dt><dd>English, Hindi, Punjabi (limited working)</dd></div></dl></section>
+</main>
+<footer id="contact"><div class="wrap"><h2>Connect with me</h2>
+<ul><li><a href="mailto:alkarana2696@gmail.com"><strong>Email</strong><span>alkarana2696@gmail.com</span></a></li>
+<li><a href="https://www.linkedin.com/in/alka-rana-939193160"><strong>LinkedIn</strong><span>My experience and education</span></a></li>
+<li><a href="https://www.behance.net/alkarana2"><strong>Behance</strong><span>My Behance profile</span></a></li></ul></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script>
+if (window.Typed && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.querySelector(".typed").textContent = "";
+  new Typed(".typed", { strings: ["UI/UX Designer", "Web Developer", "Graphic Designer"], typeSpeed: 100, backSpeed: 50, backDelay: 2000, loop: true });
+}
+</script>
+</body>
 </html>
